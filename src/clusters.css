@@ -1,0 +1,73 @@
+/* Counts and standalone price tags share the same marker pane and focus behavior. */
+.map-group {
+  --diameter: 38px;
+  pointer-events: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--diameter);
+  height: var(--diameter);
+  padding: 0 7px;
+  border: 2.5px solid #fff;
+  border-radius: 99px;
+  color: #fff;
+  background: #31856c;
+  box-shadow:
+    0 0 0 5px #20765824,
+    0 2px 7px #12393038;
+  transform: translate(-50%, -50%);
+  transition: background-color 0.14s ease;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 720;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.25px;
+}
+.map-group.medium {
+  --diameter: 43px;
+  background: #1b7058;
+}
+.map-group.big {
+  --diameter: 49px;
+  background: #105642;
+  font-size: 15px;
+}
+.map-group::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+}
+.map-group:hover,
+.map-group.lit,
+.map-group:focus-visible {
+  background: #104a3e;
+  box-shadow:
+    0 0 0 5px #efac637a,
+    0 3px 9px #0534274a;
+}
+.map-group:focus-visible {
+  outline: 3px solid #102f29;
+  outline-offset: 3px;
+}
+@media (max-width: 720px) {
+  .map-group {
+    --diameter: 35px;
+    font-size: 13px;
+  }
+  .map-group.medium {
+    --diameter: 39px;
+  }
+  .map-group.big {
+    --diameter: 45px;
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .map-group {
+    transition: none;
+  }
+}
