@@ -1,0 +1,26 @@
+{
+  "name": "追加泊点示例",
+  "demo": true,
+  "sites": [
+    {
+      "id": "example-mist",
+      "name": "霧笛の丘 RV Park",
+      "pref": "千葉県",
+      "category": "rv",
+      "lat": 35.159,
+      "lng": 139.916,
+      "cover": "sea",
+      "features": ["海景", "电源", "温泉"],
+      "intro": "虚构示例。试着把这里加入收藏，再从东京出发规划周末。",
+      "spots": [
+        { "name": "岬町食堂", "lat": 35.209, "lng": 139.936, "kind": "food", "meal": "main", "slot": "lunch", "open": "11:00", "end": "14:00" },
+        { "name": "風見の展望台", "lat": 35.19, "lng": 139.925, "kind": "view", "duration": 55 },
+        { "name": "波音珈琲", "lat": 35.181, "lng": 139.921, "kind": "food", "coffee": true, "specialty": "海盐拿铁", "open": "10:00", "end": "17:00" },
+        { "name": "丘の炭火焼き", "lat": 35.159, "lng": 139.916, "kind": "food", "meal": "main", "slot": "dinner", "open": "17:00", "end": "20:00" },
+        { "name": "霧笛の湯", "lat": 35.159, "lng": 139.916, "kind": "bath", "end": "22:00" },
+        { "name": "朝凪の小径", "lat": 35.146, "lng": 139.924, "kind": "view", "duration": 65 },
+        { "name": "青舟すし", "lat": 35.161, "lng": 139.923, "kind": "food", "meal": "main", "slot": "lunch", "open": "11:00", "end": "14:30" }
+      ]
+    }
+  ]
+}
