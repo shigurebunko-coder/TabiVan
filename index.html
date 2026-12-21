@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software" data-radius="round">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="application-name" content="泊野 Open" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="泊野 Open" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="page-type" content="software" />
+    <title>泊野 TabiVan Open · 周末车中泊</title>
+    <meta name="description" content="挑选日本车中泊地，把温泉、当地美食和观光排入两天一夜的旅行。" />
+    <meta property="og:title" content="泊野 TabiVan Open · 周末车中泊" />
+    <meta property="og:description" content="探索车中泊地，安排两天一夜。" />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/180.png" />
+    <link rel="stylesheet" href="assets/leaflet.css" />
+    <link rel="stylesheet" href="src/style.css" />
+    <link rel="stylesheet" href="src/clusters.css" />
+  </head>
+  <body>
+    <a class="skip" href="#panel">跳到地点和行程</a>
+    <header id="top"></header>
+    <main id="app">
+      <section id="panel" tabindex="-1" aria-label="地点和行程">
+        <div id="tools"></div>
+        <div id="scroll"></div>
+        <div id="dock"></div>
+      </section>
+      <section id="canvas" aria-label="日本车中泊地图">
+        <div id="map"></div>
+        <div id="maptools"></div>
+        <div class="attr">
+          <a href="https://openfreemap.org" target="_blank" rel="noreferrer">OpenFreeMap</a> ·
+          <a href="https://www.openmaptiles.org/" target="_blank" rel="noreferrer">© OpenMapTiles</a> ·
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer"
+            >© OpenStreetMap</a
+          >
+          ·
+          <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a>
+        </div>
+      </section>
+    </main>
+
+    <nav id="bottom" aria-label="手机导航"></nav>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <div id="toast" role="status"></div>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
