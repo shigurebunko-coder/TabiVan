@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 500" width="900" height="500">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#80b3ba"/><stop offset=".31" stop-color="#fff0bd"/><stop offset=".55" stop-color="#ffc679"/>
+    </linearGradient>
+    <linearGradient id="field" x1=".2" y1=".1" x2=".8" y2=".9">
+      <stop stop-color="#edca62"/><stop offset="1" stop-color="#87b76a"/>
+    </linearGradient>
+    <pattern id="paper" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#fff3ca" d="M1 0h1v1H1zM3 2h1v1H3z"/>
+      <path fill="#0c313b" d="M2 1h1v1H2z"/>
+    </pattern>
+    <path id="cedar" d="M0 0l-17 57 4-3-15 47 22-5v25H4V97l21 3-12-43 5 4z"/>
+    <g id="grove">
+      <use xlink:href="#cedar" transform="translate(2 17) scale(.58)"/>
+      <use xlink:href="#cedar" transform="translate(18) scale(.74)"/>
+      <use xlink:href="#cedar" transform="translate(37 31) scale(.42)"/>
+      <use xlink:href="#cedar" transform="translate(49 17) scale(.57)"/>
+    </g>
+    <g id="house">
+      <path fill="#fff0c6" d="M0 17h126v46H0z"/>
+      <path fill="#ffcf83" d="M90 17h36v46H90z"/>
+      <path fill="#274148" d="M-14 27Q5 20 11-2h101q6 23 26 29H89l-7 8-10-8z"/>
+      <path fill="#a44933" d="M-14 27Q5 20 11-2h99L93 24l-14 3z"/>
+      <path fill="#e67945" d="M-8 22L9 3h91l-8 6-78 2z"/>
+      <path fill="#233f42" d="M10 29h6v34h-6zm26 0h5v34h-5zm23 0h5v34h-5zm20 0h5v34h-5zm12 0h5v34h-5zm7 11h17v23H98zM2 40h74v15H2zM-17 62h147v5H-17zM4-6h112v5H4z"/>
+      <path fill="#efe4ac" d="M7 43h2v10H7zm13 0h2v10h-2zm10 0h2v10h-2zm15 0h2v10h-2zm10 0h2v10h-2zm12 0h2v10h-2zm37-32 9 12h-18z"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h900v500H0z"/>
+  <circle cx="351" cy="151" r="81" fill="#ffcc69" opacity=".54"/>
+  <circle cx="351" cy="151" r="66" fill="#ffab53"/>
+  <path fill="#fff2c6" d="M0 98l68-8q38-46 90-10 28-8 54 7l100 13-177-2 40 6H0zm249 36 65-4 94 8H244zm270-21 76-8q53-59 111-10 53-30 86 0l108 1v20H669l34-4z"/>
+  <path fill="#a1b89c" d="M0 209l85-34 44 6 66-25 71 15 23 14 40-8 43 13 69-31 54 11 103-29 34 8 43-18 62 18 50-15 113 4v121H0z"/>
+  <path fill="#77a599" d="M0 176l78-21 54 18 37-4 53 25 45 7 34 18 58-5 86-24 46 5 83-32 52 14 131-57 143 62v134H0z"/>
+  <path fill="#f3e7b3" opacity=".75" d="M119 191l157 11 258 22-176-4-16 4-121-16zM449 168l171-11 78 1-61 7 31 5z"/>
+  <path fill="#407d76" d="M0 123l64 16 64 29 42 14 73 33 67 8 71 22 110-30 89-10 88-32 90-7 56-36 86-20v216H0z"/>
+  <path fill="#315f59" d="M0 169c124-11 206 86 333 72q115-12 208-2l87-32L900 94v196L0 350z"/>
+  <g fill="#315f59">
+    <use xlink:href="#grove" transform="translate(103 145) scale(.78)"/>
+    <use xlink:href="#grove" transform="translate(152 171) scale(.62)"/>
+    <use xlink:href="#grove" transform="translate(183 176) scale(.62)"/>
+    <use xlink:href="#grove" transform="translate(754 63) scale(1.23)"/>
+    <use xlink:href="#grove" transform="translate(816 24) scale(1.5)"/>
+  </g>
+  <path fill="#629765" d="M0 209Q213 212 356 256C583 291 711 165 900 148v352H0z"/>
+  <path fill="url(#field)" d="M0 217c178-3 313 65 438 46 166-25 311-51 462-69v306H0z"/>
+  <path fill="#f2cc65" d="M423 276q58-49 215-55l210-5 52-23v81z"/>
+  <path fill="#427d5b" d="M0 235c192 26 214 44 366 38q116-5 179-26c-69 45-340 38-422 14Q62 247 0 250zm900-53q-76 21-197 21 125 8 197 1z"/>
+  <g fill="#1d534b">
+    <use xlink:href="#grove" transform="translate(572 108) scale(1.6)"/>
+    <use xlink:href="#grove" transform="translate(542 154) scale(1.15)"/>
+    <use xlink:href="#grove" transform="translate(665 166) scale(.89)"/>
+    <use xlink:href="#grove" transform="translate(418 174) scale(1.03)"/>
+    <path d="M385 253q89-20 145-11l110-11-67-10-150 18z"/>
+  </g>
+  <use xlink:href="#house" transform="translate(606 189) scale(.73)"/>
+  <use xlink:href="#house" transform="translate(476 179)"/>
+  <path fill="#8c904c" d="M402 252l158-13 74-7 76-12 1 23-114 11-173 1z"/>
+  <path fill="#ffed9a" d="M450 259l194-18-141 21-116 5zm228-22q118-20 222-26v6q-135 7-222 20z"/>
+  <path fill="#31694e" d="M0 264c148-7 236 47 426 13q49-10 154-13c-114 14-218 39-342 37q-108-18-238-14zm900-26c-184-1-204 35-335 39s-167 40-274 42c-97 1-136-24-291-21v20c134-12 170 23 316 14 116-7 120-38 241-41s147-27 222-30l121-6z"/>
+  <path fill="#fbe38b" d="M69 328c263 51 358-1 411-14 62-16 247-27 289-36 42-10 85-18 131-14v8c-87-3-195 29-321 35-168 9-156 91-510 21z"/>
+  <path fill="#235f52" d="M0 325c132 0 227 48 365 21 119-22 128-32 258-39s186-44 277-47v24c-99-1-189 34-280 38-177 8-213 48-353 53S92 345 0 362z"/>
+  <path fill="#e2bd55" d="M419 380q61-38 189-50c122-10 217-44 292-42v42l-380 63z"/>
+  <path fill="#206151" d="M0 391q206-20 329 2c151 28 251-69 444-60 48 2 84-31 127-30v44c-241-7-343 58-552 93L0 416z"/>
+  <path fill="#a5bd61" d="M0 442q216-50 369-18t315-28q98-38 216-36v140H0z"/>
+  <path fill="#f8d582" d="M511 244c-136 0-109 54-227 55-71 0-95 22-26 26s204 28 200 55c-2 19-61 54-96 120h-95c8-41 132-87 143-118 11-28-96-41-157-45-112-7-60-42 24-43 102-1 105-53 234-50z"/>
+  <path fill="#fff1c0" d="M395 412l-75 77-38 6 25-28zm-115-85q127 5 171 42-48-31-171-42zm-70-17q15-12 67-12l23-1-17 3q-50 0-73 10z"/>
+  <path fill="#447854" d="M0 419q171 4 276 39l-75 42H0zm467 29q117-52 220-46c56 4 117-14 213-26v41q-93-8-224 19-109 17-209 12z"/>
+  <g fill="#153f40">
+    <use xlink:href="#grove" transform="translate(65 147) scale(2.12)"/>
+    <use xlink:href="#cedar" transform="translate(32 46) scale(3.1)"/>
+    <use xlink:href="#grove" transform="translate(746 263) scale(2.02)"/>
+    <use xlink:href="#cedar" transform="translate(868 143) scale(2.9)"/>
+    <path d="M0 289l90 45 65 34 23 50 104 31 99 51H0zm900 78-115 54-89-4-68 16-93 6-147 61h512z"/>
+  </g>
+  <path fill="#30624b" d="M0 391l72 8 130 67-101-22 12 14-113-7zm679 72 84-32 134-19-61 27-78 11z"/>
+  <path d="M434 119q12-3 22 6 6-14 19-13m-77-15q11-1 16 5 5-9 14-8" fill="none" stroke="#35555b" stroke-width="3" stroke-linecap="round"/>
+  <path fill="url(#paper)" opacity=".3" d="M0 0h900v500H0z"/>
+</svg>
